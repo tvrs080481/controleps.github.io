@@ -1,0 +1,76 @@
+body {
+    background-color: #f4f6f9;
+}
+
+h1 {
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.table thead th {
+    text-align: center;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+    text-align: center;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+#botao-flutuante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #0d6efd; /* azul Bootstrap */
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 1050; /* acima do bootstrap modal */
+  user-select: none;
+}
+#botao-flutuante:hover {
+  background-color: #0b5ed7;
+}
+
+#botao-flutuante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 65px;
+  height: 65px;
+  background-color: white;
+  border: 2px solid #0d6efd;
+  z-index: 1050;
+  cursor: pointer;
+  overflow: hidden;
+  padding: 5px;
+  transition: all 0.3s ease-in-out;
+}
+
+#botao-flutuante:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.7);
+}
+
+.logo-flutuante {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
